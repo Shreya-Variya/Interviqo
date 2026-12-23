@@ -1,0 +1,55 @@
+<svg width="330" height="72" viewBox="0 0 330 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="interviqoGradient" x1="8" y1="8" x2="62" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <g>
+    <path
+      d="M18 8C12.477 8 8 12.477 8 18V48C8 53.523 12.477 58 18 58H28L38 68V58H48C53.523 58 58 53.523 58 48V18C58 12.477 53.523 8 48 8H18Z"
+      fill="url(#interviqoGradient)"
+    />
+
+    <circle cx="25" cy="22" r="3.2" fill="white"/>
+
+    <path
+      d="M22.2 29.5C22.2 27.953 23.453 26.7 25 26.7C26.547 26.7 27.8 27.953 27.8 29.5V43.5C27.8 45.047 26.547 46.3 25 46.3C23.453 46.3 22.2 45.047 22.2 43.5V29.5Z"
+      fill="white"
+    />
+
+    <path
+      d="M39.5 26.5C33.425 26.5 28.5 31.425 28.5 37.5C28.5 43.575 33.425 48.5 39.5 48.5C42.15 48.5 44.58 47.565 46.48 46L51 50.5V39.5C51 32.32 45.18 26.5 38 26.5H39.5Z"
+      fill="white"
+      fill-opacity="0.96"
+    />
+
+    <circle cx="36" cy="37" r="2.3" fill="#6366F1"/>
+    <circle cx="43" cy="37" r="2.3" fill="#6366F1"/>
+  </g>
+
+  <text
+    x="76"
+    y="48"
+    class="interviqo-wordmark"
+    font-family="Inter, DM Sans, Manrope, Arial, sans-serif"
+    font-size="36"
+    font-weight="700"
+    letter-spacing="-1.4"
+  >
+    Interviqo
+  </text>
+
+  <style>
+    .interviqo-wordmark {
+      fill: #111827;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .interviqo-wordmark {
+        fill: #ffffff;
+      }
+    }
+  </style>
+</svg>
